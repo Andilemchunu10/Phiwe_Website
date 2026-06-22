@@ -1,0 +1,17 @@
+{
+  "name": "cx-leads-website",
+  "version": "1.0.0",
+  "description": "CX Leads One-Page Marketing Website",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --run"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "jsdom": "^24.0.0",
+    "fast-check": "^3.18.0",
+    "axe-core": "^4.9.0",
+    "color2k": "^2.0.3"
+  }
+}
